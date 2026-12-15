@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practice MCQ · Marketing Strategy</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="header-inner"><a class="brand" href="index.html">Marketing Strategy <span>· revision</span></a><nav class="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="session-1.html">Session 1</a><a href="session-2.html">Session 2</a><a href="session-3.html">Session 3</a><a href="session-4.html">Session 4</a><a href="markstrat.html">Markstrat rules</a><a href="summaries.html">Summaries</a><a href="revision.html">Revision</a><a href="mcq.html">MCQ</a></nav></div></header>
+
+<main class="container page">
+  <div class="quiz" id="quiz">
+    <!-- Start screen -->
+    <section id="q-start">
+      <p class="eyebrow">Practice</p>
+      <h1>MCQ</h1>
+      <p class="lead">One question at a time, with the correct answer explained. Answer options are shuffled every round.</p>
+      <h3>Topic</h3>
+      <div class="seg" id="seg-session" role="group" aria-label="Topic"></div>
+      <h3>Number of questions</h3>
+      <div class="seg" id="seg-count" role="group" aria-label="Number of questions">
+        <button type="button" data-n="10" aria-pressed="true">10</button>
+        <button type="button" data-n="20" aria-pressed="false">20</button>
+        <button type="button" data-n="0" aria-pressed="false">All</button>
+      </div>
+      <div class="actions"><button class="btn primary" id="btn-start" type="button">Start</button></div>
+      <p class="kbd">Keyboard: A to D (or 1 to 4) to answer, Enter to continue.</p>
+    </section>
+
+    <!-- Question -->
+    <section id="q-play" hidden>
+      <div class="q-head"><span id="q-pos"></span><span id="q-tag" class="tag"></span></div>
+      <div class="progress" aria-hidden="true"><i id="q-bar"></i></div>
+      <p class="q-text" id="q-text"></p>
+      <div class="opts" id="q-opts"></div>
+      <div class="explain" id="q-explain" aria-live="polite"></div>
+      <div class="actions">
+        <button class="btn primary" id="btn-next" type="button" hidden>Next question</button>
+        <button class="btn ghost" id="btn-quit" type="button">Stop</button>
+      </div>
+    </section>
+
+    <!-- Result -->
+    <section id="q-end" hidden>
+      <p class="eyebrow">Result</p>
+      <p class="score-big" id="r-score"></p>
+      <p class="lead" id="r-msg"></p>
+      <div class="actions">
+        <button class="btn primary" id="btn-retry-wrong" type="button">Retry my mistakes</button>
+        <button class="btn secondary" id="btn-again" type="button">New round</button>
+      </div>
+      <div id="r-review"></div>
+    </section>
+  </div>
+</main>
+<footer class="site"><div class="container">Questions written from the slides and the handbook. To review a concept: <a href="summaries.html">summary sheets</a> or <a href="revision.html">revision sheet</a>.</div></footer>
+<script src="assets/app.js"></script>
+<script src="assets/mcq-data.js"></script>
+<script src="assets/mcq.js"></script>
+</body>
+</html>

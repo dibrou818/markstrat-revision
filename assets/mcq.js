@@ -1,8 +1,8 @@
-// Moteur du QCM : filtre par thème, mélange, correction immédiate, revue des erreurs.
+// MCQ engine: topic filter, shuffle, immediate feedback, review of mistakes.
 (function () {
-  const ALL = window.QCM || [];
+  const ALL = window.MCQ || [];
   const THEMES = [
-    ['ALL', 'Tout'], ['S1', 'Session 1'], ['S2', 'Session 2'], ['S3', 'Session 3'], ['S4', 'Session 4'], ['MS', 'Règles']
+    ['ALL', 'All'], ['S1', 'Session 1'], ['S2', 'Session 2'], ['S3', 'Session 3'], ['S4', 'Session 4'], ['MS', 'Rules']
   ];
   const LABEL = Object.fromEntries(THEMES);
   const $ = id => document.getElementById(id);
@@ -11,7 +11,7 @@
 
   let theme = 'ALL', count = 10, deck = [], i = 0, answers = [], locked = false;
 
-  // Filtres
+  // Filters
   const segS = $('seg-session');
   segS.innerHTML = THEMES.map(([k, l]) => {
     const n = k === 'ALL' ? ALL.length : ALL.filter(q => q.s === k).length;
@@ -35,7 +35,7 @@
 
   function render() {
     const q = deck[i]; locked = false;
-    $('q-pos').textContent = `Question ${i + 1} / ${deck.length}`;
+    $('q-pos').textContent = `Question ${i + 1} of ${deck.length}`;
     $('q-tag').textContent = LABEL[q.s];
     $('q-bar').style.width = (100 * i / deck.length) + '%';
     $('q-text').textContent = q.q;
@@ -52,12 +52,12 @@
     answers.push({ q, k, ok });
     $('q-opts').querySelectorAll('.opt').forEach((b, n) => {
       b.disabled = true;
-      if (n === q.a) { b.classList.add('correct'); b.querySelector('.st').textContent = 'Bonne réponse'; }
-      else if (n === k) { b.classList.add('wrong'); b.querySelector('.st').textContent = 'Votre réponse'; }
+      if (n === q.a) { b.classList.add('correct'); b.querySelector('.st').textContent = 'Correct answer'; }
+      else if (n === k) { b.classList.add('wrong'); b.querySelector('.st').textContent = 'Your answer'; }
     });
     $('q-explain').innerHTML = `<div class="callout ${ok ? 'ok' : 'warn'}"><span class="label">${ok ? 'Correct' : 'Incorrect'}</span>${esc(q.e)}</div>`;
     const next = $('btn-next');
-    next.textContent = i + 1 < deck.length ? 'Question suivante' : 'Voir le résultat';
+    next.textContent = i + 1 < deck.length ? 'Next question' : 'See the result';
     next.hidden = false; next.focus({ preventScroll: true });
   }
 
@@ -67,12 +67,12 @@
     const good = answers.filter(a => a.ok).length, n = answers.length;
     const pct = n ? Math.round(100 * good / n) : 0;
     $('r-score').textContent = `${good} / ${n}`;
-    $('r-msg').textContent = !n ? 'Aucune réponse.' : pct >= 80 ? `${pct} % de bonnes réponses. Solide.` : pct >= 50 ? `${pct} % de bonnes réponses. Revoyez les questions ci-dessous.` : `${pct} % de bonnes réponses. Relisez les fiches puis refaites vos erreurs.`;
+    $('r-msg').textContent = !n ? 'No answers.' : pct >= 80 ? `${pct}% correct. Solid.` : pct >= 50 ? `${pct}% correct. Review the questions below.` : `${pct}% correct. Reread the summary sheets, then retry your mistakes.`;
     const wrong = answers.filter(a => !a.ok);
     $('btn-retry-wrong').hidden = !wrong.length;
     $('r-review').innerHTML = wrong.length
-      ? '<h2>À revoir</h2>' + wrong.map(a => `<div class="review-item"><p><strong>${esc(a.q.q)}</strong></p><p class="small ans-ko">Votre réponse : ${esc(a.q.o[a.k])}</p><p class="small ans-ok">Bonne réponse : ${esc(a.q.o[a.q.a])}</p><p class="small">${esc(a.q.e)}</p></div>`).join('')
-      : (n ? '<div class="callout ok"><span class="label">Sans faute</span>Aucune erreur sur cette série.</div>' : '');
+      ? '<h2>To review</h2>' + wrong.map(a => `<div class="review-item"><p><strong>${esc(a.q.q)}</strong></p><p class="small ans-ko">Your answer: ${esc(a.q.o[a.k])}</p><p class="small ans-ok">Correct answer: ${esc(a.q.o[a.q.a])}</p><p class="small">${esc(a.q.e)}</p></div>`).join('')
+      : (n ? '<div class="callout ok"><span class="label">Perfect score</span>No mistakes in this round.</div>' : '');
     show('q-end');
   }
 
