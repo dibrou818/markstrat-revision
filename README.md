@@ -1,16 +1,16 @@
-# Révision Marketing Strategy · Circular Markstrat
+# Marketing Strategy · Circular Markstrat revision
 
-Support de révision du cours Marketing Strategy (IESEG, S7).
+Revision material for the Marketing Strategy course (IESEG, S7).
 
-- `knowledge/` : toutes les connaissances extraites des slides, du handbook et de nos rapports, en Markdown (commencer par `00_INDEX.md`).
-- `site/` : site de révision statique (sessions 1 à 4, règles Markstrat, fiches de synthèse, fiche de révision, QCM de 113 questions).
+- `knowledge/`: all the knowledge extracted from the slides, the handbook and our reports, in Markdown (start with `00_INDEX.md`).
+- `site/`: static revision website (sessions 1 to 4, Markstrat rules, summary sheets, revision sheet, MCQ with 113 questions).
 
-## Ouvrir le site
+## Opening the site
 
-Ouvrir `site/index.html` dans un navigateur, ou :
+Open `site/index.html` in a browser, or run:
 
 ```bash
 python3 -m http.server 8765 --directory site
 ```
 
-puis aller sur http://localhost:8765.
+then go to http://localhost:8765.

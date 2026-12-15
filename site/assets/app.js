@@ -1,6 +1,6 @@
-// Navigation active, sommaire suivi au défilement, checklist mémorisée.
+// Active nav link, scroll-tracked table of contents, saved checklist.
 (function () {
-  // Lien actif dans le menu
+  // Active link in the menu
   const here = location.pathname.split('/').pop() || 'index.html';
   document.querySelectorAll('.nav a').forEach(a => {
     if (a.getAttribute('href') === here) a.setAttribute('aria-current', 'page');
@@ -8,7 +8,7 @@
   const cur = document.querySelector('.nav a[aria-current="page"]');
   if (cur) cur.scrollIntoView({ block: 'nearest', inline: 'center' });
 
-  // Sommaire : surligne la section visible
+  // Table of contents: highlight the visible section
   const links = [...document.querySelectorAll('.toc a[href^="#"]')];
   if (links.length && 'IntersectionObserver' in window) {
     const map = new Map(links.map(a => [a.getAttribute('href').slice(1), a]));
@@ -23,7 +23,7 @@
     map.forEach((_, id) => { const el = document.getElementById(id); if (el) io.observe(el); });
   }
 
-  // Checklist (page Révision)
+  // Checklist (Revision page)
   const boxes = [...document.querySelectorAll('.check input[type=checkbox]')];
   if (boxes.length) {
     const KEY = 'ms-revision-checklist';
@@ -34,7 +34,7 @@
     const update = () => {
       const done = boxes.filter(b => b.checked).length;
       if (bar) bar.style.width = (100 * done / boxes.length) + '%';
-      if (meta) meta.textContent = done + ' / ' + boxes.length + ' notions maîtrisées';
+      if (meta) meta.textContent = done + ' / ' + boxes.length + ' concepts mastered';
     };
     boxes.forEach((b, i) => {
       const id = b.id || ('c' + i);
@@ -49,12 +49,12 @@
     if (reset) {
       let armed = false;
       reset.addEventListener('click', () => {
-        if (!armed) { armed = true; reset.textContent = 'Confirmer la remise à zéro'; return; }
+        if (!armed) { armed = true; reset.textContent = 'Confirm reset'; return; }
         boxes.forEach(b => b.checked = false); saved = {};
         try { localStorage.removeItem(KEY); } catch (e) {}
-        armed = false; reset.textContent = 'Tout décocher'; update();
+        armed = false; reset.textContent = 'Untick all'; update();
       });
-      document.addEventListener('click', e => { if (e.target !== reset && armed) { armed = false; reset.textContent = 'Tout décocher'; } });
+      document.addEventListener('click', e => { if (e.target !== reset && armed) { armed = false; reset.textContent = 'Untick all'; } });
     }
     update();
   }

@@ -1,120 +1,120 @@
-# Session 2 — Portfolio (BCG), Ansoff, STP, plan marketing, économie circulaire
+# Session 2 — Portfolio (BCG), Ansoff, STP, marketing plan, circular economy
 
-Source : `Session 2 student slides.pdf` (69 slides) + `Session 2 EXERCISE BCG.pdf`.
+Source: `Session 2 student slides.pdf` (69 slides) + `Session 2 EXERCISE BCG.pdf`.
 
-## 1. Étape 3 — Analyse de portefeuille
+## 1. Step 3 — Portfolio analysis
 
-### À quel niveau ?
-- **Niveau entreprise** : positions et allocation des ressources financières **entre SBU** → choix de la stratégie d'entreprise (et des objectifs des SBU).
-- **Niveau SBU** : positions et allocation **entre marques / produits** → choix de la stratégie de la SBU (et des objectifs marketing). *(C'est ce que l'on fait dans Markstrat : une SBU = le marché Sonite, les marques = les « activités ».)*
+### At which level?
+- **Corporate level**: positions and allocation of financial resources **across SBUs** → choice of corporate strategy (and SBU objectives).
+- **SBU level**: positions and allocation **across brands / products** → choice of SBU strategy (and marketing objectives). *(This is what you do in Markstrat: one SBU = the Sonite market, brands = the “businesses”.)*
 
-### La matrice BCG (Growth-Share Matrix, Boston Consulting Group)
-- **Attractivité du marché** → axe vertical : **taux de croissance du marché de référence**. Seuil (cut-off) : généralement la **moyenne pondérée des taux de croissance** des SBU (dans l'exercice Excel : la croissance du marché pour la période suivante, ex. 16,8 %).
-- **Compétitivité de l'entreprise** → axe horizontal : **part de marché relative (RMS) par rapport au leader**. Seuil : **RMS = 1**. L'axe est **inversé** : RMS élevée à gauche, faible à droite.
-- **RMS** = ma part de marché / part du **plus gros concurrent**. Si je suis leader : ma part / part du n°2 (donc RMS > 1).
-- **4 cases** :
-  - **Stars** (croissance forte, RMS forte, en haut à gauche) : leaders dans un marché en croissance ; consomment beaucoup de cash mais en génèrent aussi → investir pour maintenir.
-  - **Question marks / Problem children** (croissance forte, RMS faible, en haut à droite) : besoins de cash élevés, position faible → investir massivement pour devenir star, ou abandonner.
-  - **Cash cows** (croissance faible, RMS forte, en bas à gauche) : génèrent beaucoup de cash → « traire » pour financer stars et question marks.
-  - **Dogs** (croissance faible, RMS faible, en bas à droite) : peu rentables → récolter (harvest) ou retirer.
-- Cycle de vie typique (numéros sur la slide) : question mark → star → cash cow → dog.
-- **Taille de la bulle** = contribution (ou chiffre d'affaires) de la marque.
-- **Hypothèses sous-jacentes** :
-  1. **Effet d'expérience** : une part relative élevée ⇒ volume cumulé plus élevé ⇒ avantage de coût ; le plus gros concurrent est le plus rentable.
-  2. **Cycle de vie produit** : les marchés à forte croissance demandent beaucoup de cash ; les marchés matures génèrent de gros flux positifs.
+### The BCG matrix (Growth-Share Matrix, Boston Consulting Group)
+- **Market attractiveness** → vertical axis: **growth rate of the reference market**. Cut-off: usually the **weighted average of the SBUs' growth rates** (in the Excel exercise: market growth for the next period, e.g. 16.8%).
+- **Company competitiveness** → horizontal axis: **relative market share (RMS) vs the leader**. Cut-off: **RMS = 1**. The axis is **reversed**: high RMS on the left, low on the right.
+- **RMS** = my market share / share of the **largest competitor**. If I am the leader: my share / share of no. 2 (so RMS > 1).
+- **4 quadrants**:
+  - **Stars** (high growth, high RMS, top left): leaders in a growing market; use a lot of cash but also generate it → invest to maintain.
+  - **Question marks / Problem children** (high growth, low RMS, top right): high cash needs, weak position → invest heavily to become a star, or divest.
+  - **Cash cows** (low growth, high RMS, bottom left): generate a lot of cash → “milk” them to fund stars and question marks.
+  - **Dogs** (low growth, low RMS, bottom right): low profitability → harvest or divest.
+- Typical life cycle (numbers on the slide): question mark → star → cash cow → dog.
+- **Bubble size** = brand contribution (or revenues).
+- **Underlying assumptions**:
+  1. **Experience effect**: a high relative share ⇒ higher cumulative volume ⇒ cost advantage; the largest competitor is the most profitable.
+  2. **Product life cycle**: high-growth markets require a lot of cash; mature markets generate large positive cash flows.
 
-### Méthode de l'exercice BCG (6 étapes)
-1. Identifier le(s) segment(s) ciblé(s) par chaque produit du marché (là où sa part est la plus élevée).
-2. Taux de croissance **de la période suivante** pour les segments visés (Market Forecast).
-3. Calculer la part de marché relative.
-4. Dessiner la matrice (Excel : graphique **bulles 3-D**).
-5. Commenter la « santé » du portefeuille.
-6. Recommandations pour l'avenir de la SBU.
+### BCG exercise method (6 steps)
+1. Identify the segment(s) targeted by each product in the market (where its share is highest).
+2. **Next-period** growth rate for the targeted segments (Market Forecast).
+3. Calculate the relative market share.
+4. Draw the matrix (Excel: **3-D bubble** chart).
+5. Comment on the “health” of the portfolio.
+6. Recommendations for the future of the SBU.
 
-### Faire le graphique dans Excel
-1. Tableau : segment cible, marque, RMS, croissance, contribution.
-2. Insertion → nuage de points ou bulles → **bulles 3-D**.
-3. Clic droit → Sélectionner des données → une série par bulle.
-4. Axe X : min 0, max ≥ 2 (pour voir toutes les bulles), cocher **« valeurs en ordre inverse »**, l'axe vertical croise à **1** (seuil).
-5. Axe Y : l'axe horizontal croise au **taux de croissance de la période suivante** (ex. 0,168) (seuil).
-6. Supprimer le quadrillage.
+### Making the chart in Excel
+1. Table: targeted segment, brand, RMS, growth, contribution.
+2. Insert → scatter or bubble → **3-D bubble**.
+3. Right-click → Select data → one series per bubble.
+4. X axis: min 0, max ≥ 2 (to see all bubbles), tick **“values in reverse order”**, the vertical axis crosses at **1** (cut-off).
+5. Y axis: the horizontal axis crosses at the **next-period growth rate** (e.g. 0.168) (cut-off).
+6. Remove gridlines.
 
-## 2. Étape 4 — Stratégies produit-marché (matrice d'Ansoff)
+## 2. Step 4 — Product-market strategies (Ansoff matrix)
 
-|  | Produits existants | Nouveaux produits |
+|  | Existing products | New products |
 |---|---|---|
-| **Marchés existants** | Pénétration de marché | Développement de produit |
-| **Nouveaux marchés** | Développement de marché | Diversification |
+| **Existing markets** | Market penetration | Product development |
+| **New markets** | Market development | Diversification |
 
-### Market penetration (produit existant, marché existant)
-- Chercher une **plus grande part de marché** là où on a déjà une offre :
-  - augmenter le taux d'usage/consommation des clients actuels ;
-  - attirer les clients des concurrents ;
-  - stimuler l'essai chez les consommateurs potentiels.
-- **Dans Markstrat** : augmenter sa part en **baissant le prix** (pour les clients sensibles au prix seulement), en **rapprochant les caractéristiques du produit des attentes** (idéal du segment), en **augmentant les efforts marketing** (pub, force de vente).
-- Question A1 (équipe S, SOFT & SOLO) : rapprocher SOLO des Millennials / SOFT des Gen-Z (prix, perceptions), plus de pub.
+### Market penetration (existing product, existing market)
+- Seek a **larger market share** where you already have an offering:
+  - increase the usage rate of current customers;
+  - attract competitors' customers;
+  - stimulate trial by potential consumers.
+- **In Markstrat**: increase share by **lowering the price** (for price-sensitive customers only), **bringing product characteristics closer to expectations** (segment ideal), **increasing marketing efforts** (advertising, sales force).
+- Question A1 (team S, SOFT & SOLO): move SOLO closer to Millennials / SOFT closer to Gen-Z (price, perceptions), more advertising.
 
-### Market development (produit existant, nouveau marché)
-- Proposer l'offre existante à **d'autres marchés/segments**. Nécessite : modifier l'offre de base, d'autres canaux, changer l'effort de vente et la pub, analyser forces/faiblesses et **capacité de riposte** des concurrents.
-- **Dans Markstrat** : entrer sur un **segment non exploité avec un produit existant** — faisable **seulement si les attentes des clients sont assez proches** ; avantage : **pas ou peu d'investissement R&D**.
-- Question A2 : l'équipe dont une marque est proche d'un idéal de segment encore mal servi.
+### Market development (existing product, new market)
+- Offer the existing offering to **other markets/segments**. Requires: modifying the basic offering, other channels, changing sales effort and advertising, analysing competitors' strengths/weaknesses and **ability to retaliate**.
+- **In Markstrat**: enter an **untapped segment with an existing product** — feasible **only if customer expectations are close enough**; advantage: **no or little R&D investment**.
+- Question A2: the team whose brand is close to the ideal point of a poorly served segment.
 
-### Product development (nouveau produit, marché existant)
-- Créer de nouvelles offres pour les marchés existants :
-  - **Product innovation** : offres totalement nouvelles ;
-  - **Product augmentation** : augmenter la valeur des offres existantes ;
-  - **Product line extension** : élargir la gamme (tailles, formes, saveurs…) — ex. iPad Air / iPad mini.
-- **Dans Markstrat** : créer un nouveau produit Sonite → comprendre les attentes du segment → lancer un **projet R&D** → investir en **pub** (notoriété) et **force de vente** (disponibilité).
+### Product development (new product, existing market)
+- Create new offerings for existing markets:
+  - **Product innovation**: completely new offerings;
+  - **Product augmentation**: increase the value of existing offerings;
+  - **Product line extension**: broaden the line (sizes, shapes, flavours…) — e.g. iPad Air / iPad mini.
+- **In Markstrat**: create a new Sonite product → understand segment expectations → launch an **R&D project** → invest in **advertising** (awareness) and **sales force** (availability).
 
-### Diversification (nouveau produit, nouveau marché)
-- Offres nouvelles pour l'organisation, vendues à des publics non servis. Tendance croissante, **stratégie la plus risquée** (offre et marché nouveaux).
-- Exemple : Coca-Cola rachète **Taylor Wine Company** en 1977 et la revend à **Seagram** en 1983.
-- **Dans Markstrat** : nouveau marché + nouveau produit pour de nouveaux clients → **gros investissement R&D**, comprendre ces nouveaux clients, **profit élevé attendu avec un prix premium**.
+### Diversification (new product, new market)
+- Offerings new to the organisation, sold to audiences not served. Growing trend, **riskiest strategy** (both offering and market are new).
+- Example: Coca-Cola buys **Taylor Wine Company** in 1977 and sells it to **Seagram** in 1983.
+- **In Markstrat**: new market + new product for new customers → **large R&D investment**, understand these new customers, **high expected profit with a premium price**.
 
-## 3. Étape 5 — Segmentation, ciblage, positionnement (STP)
+## 3. Step 5 — Segmentation, targeting, positioning (STP)
 
-### 5.1 Segmentation — pourquoi ?
-- Les besoins sont **divers** dans le marché de référence : la valeur perçue d'un même produit varie d'un client à l'autre.
-- **Marketing indifférencié** : un seul produit → valeur moyenne, certains clients très bien servis, d'autres mal (graphique : barres orange/vert autour d'une ligne).
-- **Marketing différencié** : produits A, B, C adaptés à des groupes → chaque groupe obtient plus de valeur.
+### 5.1 Segmentation — why?
+- Needs are **diverse** in the reference market: the perceived value of the same product varies from one customer to another.
+- **Undifferentiated marketing**: one product → average value, some customers very well served, others poorly (chart: orange/green bars around a line).
+- **Differentiated marketing**: products A, B, C adapted to groups → each group gets more value.
 
-### 5.2 Stratégies de ciblage (targeting)
-- **Undifferentiated marketing** : tout le marché avec **un seul produit**.
-- **Differentiated marketing** : plusieurs segments, **un produit conçu pour chacun** (ex. Colgate : Total, gamme enfants Minions).
-- **Focused (concentrated) marketing** : **un seul segment**, stratégie de spécialiste (ex. Louis Vuitton, luxe).
+### 5.2 Targeting strategies
+- **Undifferentiated marketing**: the whole market with **a single product**.
+- **Differentiated marketing**: several segments, **a product designed for each** (e.g. Colgate: Total, Minions kids' range).
+- **Focused (concentrated) marketing**: **a single segment**, specialist strategy (e.g. Louis Vuitton, luxury).
 
-### 5.3 Positionnement
-- « Positioning is the act of designing the company's offering to **occupy a distinctive place in the target market's mind** ».
-- Les marketeurs doivent : implanter les **bénéfices uniques et la différenciation** de la marque dans l'esprit du client ; planifier des positions qui donnent **le plus grand avantage** sur les cibles ; concevoir des **marketing mix** qui créent ces positions.
-- Outil : **cartes perceptuelles (positioning maps)**.
-- **Exemple Coca-Cola** : Coca-Cola classique (bonheur, partage, tradition — Marilyn, Elvis, Père Noël, « Open happiness », « Taste the feeling ») ; **Coca-Cola Light/Diet** (féminin, mode, glamour — Karl Lagerfeld, Marc Jacobs, Taylor Swift) ; **Coca-Cola Zero** (masculin, sport, « Real Coca-Cola taste and zero calories »). Même catégorie, **trois positionnements** distincts.
-- **Cartes perceptuelles Markstrat** (exercices A1–A4) : axes Economy (x) × Performance (y), idéaux de segments entourés (Boomers, Profs, Gen-X, Millennials, Gen-Z), marques nommées par la lettre de l'équipe. Question A4 : quelle équipe est dans la situation la plus difficile ? (celle dont les marques sont loin de tout idéal ou en concurrence frontale avec un leader).
+### 5.3 Positioning
+- “Positioning is the act of designing the company's offering to **occupy a distinctive place in the target market's mind**”.
+- Marketers must: plant the brand's **unique benefits and differentiation** in customers' minds; plan positions that give them **the greatest advantage** in their targets; design **marketing mixes** that create these positions.
+- Tool: **perceptual maps (positioning maps)**.
+- **Coca-Cola example**: classic Coca-Cola (happiness, sharing, tradition — Marilyn, Elvis, Santa Claus, “Open happiness”, “Taste the feeling”); **Coca-Cola Light/Diet** (feminine, fashion, glamour — Karl Lagerfeld, Marc Jacobs, Taylor Swift); **Coca-Cola Zero** (masculine, sport, “Real Coca-Cola taste and zero calories”). Same category, **three distinct positionings**.
+- **Markstrat perceptual maps** (exercises A1–A4): axes Economy (x) × Performance (y), circled segment ideal points (Boomers, Professionals, Gen-X, Millennials, Gen-Z), brands named by the team letter. Question A4: which team is in the most difficult situation? (the one whose brands are far from any ideal point or competing head-on with a leader).
 
-## 4. Étape 6 — Le plan marketing (structure)
+## 4. Step 6 — The marketing plan (structure)
 
 1. Executive summary
-2. Introduction : la **mission** de l'entreprise ; les **objectifs marketing SMART**
-3. *(numérotation des slides : 4)* **Analyse** : SWOT, analyse de portefeuille, stratégies produit-marché
-4. **Stratégie marketing pour chaque SBU** : segmentation, ciblage, positionnement
-5. **Mise en œuvre** : tactiques du marketing mix
-6. **Évaluation et contrôle**
+2. Introduction: the company's **mission**; **SMART marketing objectives**
+3. *(slide numbering: 4)* **Analysis**: SWOT, portfolio analysis, product-market strategies
+4. **Marketing strategy for each SBU**: segmentation, targeting, positioning
+5. **Implementation**: marketing mix tactics
+6. **Evaluation and control**
 
-## 5. Économie circulaire (fondations théoriques, Prof. Caroline Ducarroz)
+## 5. Circular economy (theoretical foundations, Prof. Caroline Ducarroz)
 
-Voir aussi `03_session3_circular_markstrat_intro1.md` (le même bloc est repris en S3).
+See also `03_session3_circular_markstrat_intro1.md` (the same block is repeated in S3).
 
-- **3 piliers du développement durable** (Purvis et al., 2019) : social, environnemental, économique (Venn « Sustainable » au centre ; ou cercles emboîtés Économie ⊂ Société ⊂ Environnement ; ou temple à 3 piliers).
-- **Économie circulaire vs durabilité** : l'économie circulaire couvre **deux piliers : environnemental et économique** ; c'est une stratégie importante pour atteindre les **ODD / SDGs** (Modak, in Liu 2021).
-- **Économie linéaire** = « **Take, Make, Waste** » : extraire → produire → utiliser → jeter (au mieux recyclé ou « downcyclé »). Modèle dominant ; « weapon to wage unintentional war with the planet » (Liu 2021).
-- **Économie circulaire** : réutilisation, réparation, remise à neuf, remanufacturing, recyclage → **boucle fermée**, moins de ressources, de déchets, de pollution et d'émissions. Principes (Ellen MacArthur Foundation) : **concevoir sans déchet ni pollution, garder produits et matériaux en usage, régénérer les systèmes naturels**. Des « mini-loops » : un déchet d'une étape devient un sous-produit utile ou la matière d'un autre process. Le déchet est déplacé de la fin à **début** de la chaîne.
-- **Cycle de vie / LCA** : l'économie circulaire évalue l'impact sur **tout le cycle de vie** (extraction, fabrication, emballage/distribution, usage et maintenance, réutilisation, recyclage, élimination). **Life Cycle Assessment** standardisé ISO 14040:2006 et ISO 14044:2006. Clé : améliorer l'**efficacité des ressources** en production.
-- Exemples réels : Nike (chaussures), Patagonia (réparation), comparateurs de vols avec CO₂, Vitsœ 606 (étagère modulaire), indice de réparabilité.
+- **3 pillars of sustainable development** (Purvis et al., 2019): social, environmental, economic (Venn diagram with “Sustainable” in the centre; or nested circles Economy ⊂ Society ⊂ Environment; or a temple with 3 pillars).
+- **Circular economy vs sustainability**: the circular economy covers **two pillars: environmental and economic**; it is an important strategy to reach the **SDGs** (Modak, in Liu 2021).
+- **Linear economy** = “**Take, Make, Waste**”: extract → produce → use → dispose (at best recycled or “downcycled”). Dominant model; “weapon to wage unintentional war with the planet” (Liu 2021).
+- **Circular economy**: reuse, repair, refurbishment, remanufacturing, recycling → **closed loop**, fewer resources, less waste, pollution and emissions. Principles (Ellen MacArthur Foundation): **design out waste and pollution, keep products and materials in use, regenerate natural systems**. “Mini-loops”: the waste of one stage becomes a useful by-product or the input of another process. Waste is moved from the end to the **beginning** of the chain.
+- **Life cycle / LCA**: the circular economy assesses the impact over the **whole life cycle** (extraction, manufacturing, packaging/distribution, use and maintenance, reuse, recycling, disposal). **Life Cycle Assessment** standardised by ISO 14040:2006 and ISO 14044:2006. Key: improve **resource efficiency** in production.
+- Real examples: Nike (shoes), Patagonia (repair), flight comparison sites showing CO₂, Vitsœ 606 (modular shelving), repairability index.
 
-### Les 4 axes de Circular Markstrat
-- **Axe 1 — Strategic actions** : R&D (matières premières, process, réparabilité, recyclage — **au niveau produit**) + **initiatives circulaires** (au **niveau entreprise**), visualisées sur la **circularity wheel**.
-- **Axe 2 — Company performance** : SPI = moyenne FPI + Eco-score ; **Circular report** : contribution de chaque dimension = poids de la dimension (commun à tous) × efforts de l'entreprise (spécifiques), normalisé à 100 % ; contribution côté attributs de marque (Σ = 100 %) et côté initiatives (Σ = 100 %).
-- **Axe 3 — Market pressure** : attentes circulaires **différentes selon les segments** et **croissantes avec le temps** ; carte perceptuelle **Economy × Circularity** ; **le greenwashing est puni par les consommateurs**.
-- **Axe 4 — Government pressure** : **eco-bonus** (subvention) ou **eco-malus** (taxe) selon l'eco-score ; **eco-taxes** sur des caractéristiques (ex. % de matériaux recyclables sous un seuil). Messages dans le **Message Library** (ex. taxe de $5/kg au-delà de 25 kg de carbone ; durabilité < 30 ; recyclable < 25 % ; réparabilité < 45…).
+### The 4 axes of Circular Markstrat
+- **Axis 1 — Strategic actions**: R&D (raw materials, process, repairability, recycling — **at product level**) + **circular initiatives** (at **company level**), shown on the **circularity wheel**.
+- **Axis 2 — Company performance**: SPI = average of FPI + Eco-score; **Circular report**: contribution of each dimension = dimension weight (common to all) × company efforts (specific), normalised to 100%; contribution on the brand attributes side (Σ = 100%) and on the initiatives side (Σ = 100%).
+- **Axis 3 — Market pressure**: circular expectations **differ across segments** and **increase over time**; **Economy × Circularity** perceptual map; **greenwashing is punished by consumers**.
+- **Axis 4 — Government pressure**: **eco-bonus** (subsidy) or **eco-malus** (tax) based on the eco-score; **eco-taxes** on characteristics (e.g. % of recyclable materials below a threshold). Messages in the **Message Library** (e.g. $5/kg tax above 25 kg of carbon; durability < 30; recyclable < 25%; repairability < 45…).
 
 ## To do
-- Lire le handbook jusqu'à la p. 58 avant la session 3.
+- Read the handbook up to p. 58 before session 3.
