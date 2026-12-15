@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QCM d'entraînement · Marketing Strategy</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="header-inner"><a class="brand" href="index.html">Marketing Strategy <span>· révision</span></a><nav class="nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="session-1.html">Session 1</a><a href="session-2.html">Session 2</a><a href="session-3.html">Session 3</a><a href="session-4.html">Session 4</a><a href="markstrat.html">Règles Markstrat</a><a href="fiches.html">Fiches</a><a href="revision.html">Révision</a><a href="qcm.html">QCM</a></nav></div></header>
+
+<main class="container page">
+  <div class="quiz" id="quiz">
+    <!-- Écran de départ -->
+    <section id="q-start">
+      <p class="eyebrow">Entraînement</p>
+      <h1>QCM</h1>
+      <p class="lead">Une question à la fois, avec la correction expliquée. Les réponses sont mélangées à chaque partie.</p>
+      <h3>Thème</h3>
+      <div class="seg" id="seg-session" role="group" aria-label="Thème"></div>
+      <h3>Nombre de questions</h3>
+      <div class="seg" id="seg-count" role="group" aria-label="Nombre de questions">
+        <button type="button" data-n="10" aria-pressed="true">10</button>
+        <button type="button" data-n="20" aria-pressed="false">20</button>
+        <button type="button" data-n="0" aria-pressed="false">Toutes</button>
+      </div>
+      <div class="actions"><button class="btn primary" id="btn-start" type="button">Commencer</button></div>
+      <p class="kbd">Clavier : A à D (ou 1 à 4) pour répondre, Entrée pour continuer.</p>
+    </section>
+
+    <!-- Question -->
+    <section id="q-play" hidden>
+      <div class="q-head"><span id="q-pos"></span><span id="q-tag" class="tag"></span></div>
+      <div class="progress" aria-hidden="true"><i id="q-bar"></i></div>
+      <p class="q-text" id="q-text"></p>
+      <div class="opts" id="q-opts"></div>
+      <div class="explain" id="q-explain" aria-live="polite"></div>
+      <div class="actions">
+        <button class="btn primary" id="btn-next" type="button" hidden>Question suivante</button>
+        <button class="btn ghost" id="btn-quit" type="button">Arrêter</button>
+      </div>
+    </section>
+
+    <!-- Résultat -->
+    <section id="q-end" hidden>
+      <p class="eyebrow">Résultat</p>
+      <p class="score-big" id="r-score"></p>
+      <p class="lead" id="r-msg"></p>
+      <div class="actions">
+        <button class="btn primary" id="btn-retry-wrong" type="button">Refaire mes erreurs</button>
+        <button class="btn secondary" id="btn-again" type="button">Nouvelle partie</button>
+      </div>
+      <div id="r-review"></div>
+    </section>
+  </div>
+</main>
+<footer class="site"><div class="container">Questions rédigées à partir des slides et du handbook. Pour revoir une notion : <a href="fiches.html">fiches</a> ou <a href="revision.html">fiche de révision</a>.</div></footer>
+<script src="assets/app.js"></script>
+<script src="assets/qcm-data.js"></script>
+<script src="assets/qcm.js"></script>
+</body>
+</html>
