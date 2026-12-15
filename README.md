@@ -14,3 +14,13 @@ python3 -m http.server 8765 --directory site
 ```
 
 then go to http://localhost:8765.
+
+## Online version
+
+Live site: https://dibrou818.github.io/markstrat-revision/
+
+GitHub Pages serves the `gh-pages` branch, which contains only the `site/` folder. After changing the site, commit on `main`, then republish with:
+
+```bash
+git subtree split --prefix site -b gh-pages && git push -f origin gh-pages && git branch -D gh-pages
+```
