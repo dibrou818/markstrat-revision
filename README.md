@@ -10,7 +10,7 @@ Revision material for the Marketing Strategy course (IESEG, S7).
 Open `site/index.html` in a browser, or run:
 
 ```bash
-python3 -m http.server 8765 --directory site
+python3 serve.py   # static server with Range support, so videos can be seeked
 ```
 
 then go to http://localhost:8765.

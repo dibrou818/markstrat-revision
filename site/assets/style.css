@@ -353,7 +353,10 @@ footer.site { border-top: 1px solid var(--border); padding: 28px 0 48px; font-si
 .videos { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; margin: 32px 0; }
 @media (min-width: 900px) { .videos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .video { margin: 0; background: var(--card); border-radius: var(--r-lg); padding: 10px; min-width: 0; }
-.video video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: var(--r-md); background: #000; }
+.video .frame { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: var(--r-md); overflow: hidden; background: #000; isolation: isolate; }
+@supports not (aspect-ratio: 16 / 9) { .video .frame { height: 0; padding-top: 56.25%; } }
+.video .frame video { position: absolute; inset: 0; width: 100%; height: 100%; max-width: 100%; object-fit: contain; display: block; background: #000; }
+.video .frame video:fullscreen { object-fit: contain; }
 .video figcaption { padding: 14px 12px 10px; display: grid; gap: 4px; justify-items: start; }
 .video figcaption b { font-family: var(--display); font-size: 1.1875rem; font-weight: 650; letter-spacing: -0.012em; }
 .video figcaption > span:not(.tag) { font-size: 0.875rem; color: var(--fg-2); line-height: 1.5; }

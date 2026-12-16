@@ -696,7 +696,11 @@ def build(vid, outdir, T, st):
     lst = os.path.join(outdir, '_tmp', f'{vid["id"]}.txt')
     open(lst, 'w').write(''.join(f"file '{os.path.abspath(c)}'\n" for c, _ in clips))
     out = os.path.join(outdir, f'{vid["id"]}.mp4')
-    subprocess.run([FF, '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', '-movflags', '+faststart', out], check=True)
+    # re-encode once at the end: clean timestamps, keyframe every 2 s (smooth seeking), web-friendly MP4
+    subprocess.run([FF, '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst,
+                    '-c:v', 'libx264', '-preset', 'medium', '-crf', '24', '-g', '50', '-keyint_min', '25', '-pix_fmt', 'yuv420p',
+                    '-c:a', 'aac', '-b:a', '96k', '-ar', '44100', '-ac', '1', '-avoid_negative_ts', 'make_zero',
+                    '-movflags', '+faststart', out], check=True)
     return out, round(sum(d for _, d in clips), 1)
 
 if __name__ == '__main__':

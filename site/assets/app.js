@@ -59,3 +59,9 @@
     update();
   }
 })();
+
+// Videos: only one plays at a time
+(function () {
+  const vids = [...document.querySelectorAll('video')];
+  vids.forEach(v => v.addEventListener('play', () => vids.forEach(o => { if (o !== v) o.pause(); })));
+})();
