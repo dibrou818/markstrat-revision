@@ -1,0 +1,4 @@
+_tts_cache/
+out/
+test_spec.json
+*.log

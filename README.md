@@ -24,3 +24,18 @@ GitHub Pages serves the `gh-pages` branch, which contains only the `site/` folde
 ```bash
 git subtree split --prefix site -b gh-pages && git push -f origin gh-pages && git branch -D gh-pages
 ```
+
+## Session videos
+
+`video/` builds one narrated explainer per session (English, about 5 min each) into `site/videos/`:
+
+- `video/scripts.py`: the scripts (narration, on-screen text and chart data) → writes `video/spec.json`.
+- `video/make_video.py`: the renderer (edge-tts voice + Pillow + ffmpeg), with animated chart scenes (bars, line, BCG bubbles, perceptual map, waterfall, segmented bar).
+
+```bash
+PY=$(bash ~/.claude/skills/explainer-video/scripts/setup.sh)
+cd video && python3 scripts.py && $PY make_video.py spec.json out   # add --only session-2 to re-render one video
+cp out/session-*.mp4 ../site/videos/
+```
+
+Voice tracks are cached in `video/_tts_cache/`, so re-renders work offline.
